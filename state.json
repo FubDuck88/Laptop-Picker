@@ -16,13 +16,7 @@
     "source_commit": "98032837dde5d22fab24e14bd1abf63e908264c8",
     "observed_at": "2026-12-06T05:12:04.547365+00:00"
   },
-  "active_attempt": {
-    "run_id": "47757502090",
-    "mode": "daily",
-    "started_at": "2026-12-07T05:37:06.544165+00:00",
-    "source_commit": "98032837dde5d22fab24e14bd1abf63e908264c8",
-    "prior_publication_inhibited": false
-  },
+  "active_attempt": null,
   "last_schedule": {
     "run_id": "47611819981",
     "recorded_at": "2026-12-06T05:13:22.613045+00:00",
@@ -43,10 +37,10 @@
   },
   "publication_inhibited": false,
   "last_operation": {
-    "run_id": "47611819981",
+    "run_id": "47757502090",
     "mode": "daily",
-    "outcome": "verified",
-    "recorded_at": "2026-12-06T05:13:22.613051+00:00"
+    "outcome": "degraded-retained",
+    "recorded_at": "2026-12-07T05:38:06.511147+00:00"
   },
   "recovery_drill": {
     "passed": true,
