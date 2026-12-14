@@ -9,26 +9,20 @@
   },
   "public": {
     "kind": "public-P",
-    "tag": "pages-49101693603-1",
-    "release_id": 480325496,
-    "archive_sha256": "f6711f54e006e463eafddb1268e19693e7be50e1bfadd0ad356f477f15555ee1",
-    "release_sha256": "96ad3019467c06dd77ad623ae71fc97453643ff54fce496b4c1a5d1067f0ac53",
+    "tag": "pages-49279898621-1",
+    "release_id": 481566609,
+    "archive_sha256": "3c72501c34d2a2d836a2888b3f72119b502109ec206d277882909612a319719f",
+    "release_sha256": "0dd682a3aea5b57b2b5194d13ed92f56a552d7ee08f4f19c9a062efbdadd1245",
     "source_commit": "98032837dde5d22fab24e14bd1abf63e908264c8",
-    "observed_at": "2026-12-13T11:05:26.654959+00:00"
+    "observed_at": "2026-12-14T11:53:20.538395+00:00"
   },
-  "active_attempt": {
-    "run_id": "49279898621",
-    "mode": "daily",
-    "started_at": "2026-12-14T11:52:57.645170+00:00",
-    "source_commit": "98032837dde5d22fab24e14bd1abf63e908264c8",
-    "prior_publication_inhibited": false
-  },
+  "active_attempt": null,
   "last_schedule": {
-    "run_id": "49101693603",
-    "recorded_at": "2026-12-13T11:06:43.615031+00:00",
+    "run_id": "49279898621",
+    "recorded_at": "2026-12-14T11:54:50.192501+00:00",
     "event": "schedule",
     "passed": true,
-    "release_sha256": "96ad3019467c06dd77ad623ae71fc97453643ff54fce496b4c1a5d1067f0ac53"
+    "release_sha256": "0dd682a3aea5b57b2b5194d13ed92f56a552d7ee08f4f19c9a062efbdadd1245"
   },
   "notification": {
     "issue": 1,
@@ -43,10 +37,10 @@
   },
   "publication_inhibited": false,
   "last_operation": {
-    "run_id": "49101693603",
+    "run_id": "49279898621",
     "mode": "daily",
     "outcome": "verified",
-    "recorded_at": "2026-12-13T11:06:43.615036+00:00"
+    "recorded_at": "2026-12-14T11:54:50.192507+00:00"
   },
   "recovery_drill": {
     "passed": true,
