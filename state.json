@@ -16,7 +16,13 @@
     "source_commit": "98032837dde5d22fab24e14bd1abf63e908264c8",
     "observed_at": "2026-12-20T03:06:51.832293+00:00"
   },
-  "active_attempt": null,
+  "active_attempt": {
+    "run_id": "50721378250",
+    "mode": "daily",
+    "started_at": "2026-12-21T03:29:16.005421+00:00",
+    "source_commit": "98032837dde5d22fab24e14bd1abf63e908264c8",
+    "prior_publication_inhibited": false
+  },
   "last_schedule": {
     "run_id": "50573747396",
     "recorded_at": "2026-12-20T03:08:19.135259+00:00",
